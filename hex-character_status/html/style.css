@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap');
+
+* { box-sizing: border-box; }
+body {
+    margin: 0; width: 100vw; height: 100vh; overflow: hidden;
+    font-family: 'DM Sans', sans-serif; color: #f8f3ec;
+}
+.hidden { display: none !important; }
+.panel {
+    position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%);
+    width: min(430px, calc(100vw - 36px)); padding: 27px 29px 25px;
+    background: linear-gradient(145deg, rgba(31, 25, 39, .97), rgba(17, 19, 29, .97));
+    border: 1px solid rgba(255, 255, 255, .14); border-radius: 17px;
+    box-shadow: 0 22px 80px rgba(0,0,0,.45), inset 0 1px rgba(255,255,255,.06);
+}
+.panel:before {
+    content: ''; position: absolute; left: 22px; right: 22px; top: 0; height: 3px;
+    border-radius: 0 0 8px 8px;
+    background: linear-gradient(90deg, #f49a55, #c58ce8, #79c9c2);
+}
+.eyebrow { color: #d6a5d9; font-size: 10px; font-weight: 700; letter-spacing: 2.1px; }
+h1, h2 { font-family: 'Playfair Display', Georgia, serif; margin: 9px 0 7px; font-weight: 600; }
+h1 { font-size: 28px; }
+h2 { font-size: 25px; padding-right: 22px; }
+.sub { color: #b8b1bf; font-size: 12px; line-height: 1.5; margin: 0 0 17px; }
+textarea {
+    width: 100%; height: 112px; resize: none; border-radius: 10px;
+    border: 1px solid rgba(255,255,255,.13); background: rgba(5,7,13,.42);
+    color: #fff; outline: none; padding: 13px; font: 13px/1.5 'DM Sans', sans-serif;
+}
+textarea:focus { border-color: #c58ce8; box-shadow: 0 0 0 2px rgba(197,140,232,.12); }
+textarea::placeholder { color: #777181; }
+.meta { display: flex; justify-content: space-between; color: #8f8998; font-size: 10px; margin: 8px 1px 17px; }
+.actions { display: flex; justify-content: flex-end; gap: 9px; }
+button { border: 0; cursor: pointer; font: 600 12px 'DM Sans', sans-serif; border-radius: 8px; padding: 11px 16px; }
+.primary { color: #21172a; background: linear-gradient(100deg, #f4a15f, #d79cda); }
+.secondary { color: #d6cfdb; background: rgba(255,255,255,.08); }
+.viewer { width: min(380px, calc(100vw - 36px)); padding: 27px 28px 22px; }
+.statusText {
+    margin-top: 15px; padding: 15px 16px; min-height: 66px; white-space: pre-wrap;
+    overflow-wrap: anywhere; border-radius: 10px; background: rgba(255,255,255,.055);
+    border-left: 2px solid #d69bd5; color: #eee7f0; font-size: 14px; line-height: 1.65;
+}
+.footer { margin-top: 16px; color: #898392; font-size: 10px; letter-spacing: .35px; }
